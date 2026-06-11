@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cua-computer-use"
+version = "0.1.0"
+description = "Codex-style Computer Use MCP facade backed by cua-driver"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cua-computer-use = "cua_computer_use.cli:main"
+cua-computer-use-mcp = "cua_computer_use.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
